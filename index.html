@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>じゅん忘年会参加確認</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="contact-form">
+        <p class="title">忘年会参加確認</p>
+        <p>※開催予定日：12月23日</p>
+
+        <form action="https://formspree.io/f/xovkypyl" method="POST">
+
+            <div class="item">
+                <label class="label" for="name">名前</label>
+                <input type="text" class="inputs" name="名前" id="name" required>
+            </div>
+
+            <div class="item">
+                <label class="label" for="email">メールアドレス</label>
+                <input type="email" class="inputs" name="メールアドレス" id="email" required>
+            </div>
+
+            <div class="item">
+                <p class="label">参加有無</p>
+                <div class="inputs radio-group">
+                    <label><input type="radio" name="参加有無" value="参加" required> 参加</label>
+                    <label><input type="radio" name="参加有無" value="不参加"> 不参加</label>
+                </div>
+                <p class="note">まだわからない場合は「参加」を選択してください。</p>
+                <p><a href="syosai.html" target="_blank" class="link">▶ 忘年会の詳細はこちら</a></p>
+            </div>
+
+            <div class="item">
+                <label class="label" for="question">質問などあれば</label>
+                <textarea class="inputs" name="質問・メッセージ" id="question" placeholder="なにか質問などあれば"></textarea>
+            </div>
+
+            <h4 class="warning">参加できない人はグループの退会をお願いします。</h4>
+
+            <div class="button-area">
+                <input type="submit" value="決定" class="btn submit" />
+                <input type="reset" value="リセット" class="btn reset" />
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>
